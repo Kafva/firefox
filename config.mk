@@ -1,8 +1,8 @@
 MOZILLA_UNIFIED_URL := https://github.com/mozilla-firefox/firefox.git
-MOZILLA_UNIFIED_REV := FIREFOX_153_0_3_RELEASE
+MOZILLA_UNIFIED_REV := FIREFOX_RELEASE_159_BASE
 
 PDF_JS_URL := https://codeberg.org/kafva/pdf.js
-PDF_JS_REV := 314cdf40413b0520a4c8732e039f7339115217f0
+PDF_JS_REV := 6fd6522ff71ec0e6a446d081cdb4c688cb7e29d2
 
 # https://firefox-source-docs.mozilla.org/writing-rust-code/update-policy.html
 RUST_VERSION = 1.94
