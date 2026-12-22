@@ -1,11 +1,11 @@
 MOZILLA_UNIFIED_URL := https://github.com/mozilla-firefox/firefox.git
-MOZILLA_UNIFIED_REV := FIREFOX_RELEASE_159_BASE
+MOZILLA_UNIFIED_REV := FIREFOX_RELEASE_162_BASE
 
 PDF_JS_URL := https://codeberg.org/kafva/pdf.js
-PDF_JS_REV := 6fd6522ff71ec0e6a446d081cdb4c688cb7e29d2
+PDF_JS_REV := 361263e17c82391e3fd9051003bc593feb07670b
 
 # https://firefox-source-docs.mozilla.org/writing-rust-code/update-policy.html
-RUST_VERSION = 1.94
+RUST_VERSION = 1.95
 
 # Target settings
 ifeq ($(TARGET),macos)
